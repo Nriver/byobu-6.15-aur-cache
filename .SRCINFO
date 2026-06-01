@@ -1,0 +1,19 @@
+pkgbase = byobu
+	pkgdesc = Enhanced tmux
+	pkgver = 6.15
+	pkgrel = 1
+	url = https://byobu.org/
+	arch = any
+	license = GPL-3.0-only
+	makedepends = gettext
+	makedepends = git
+	makedepends = setconf
+	depends = libnewt
+	depends = python
+	depends = tmux
+	source = git+https://github.com/dustinkirkland/byobu#tag=6.15
+	source = byobu-6.14-fix-double-install.patch
+	b2sums = 99c4971c0c7a958dd16e046e9c25f9ab6ee5f88b2dc0d12fd16f7fa5ef0546d077f1e1393c370d1fc4733e3f07cbcb88b8c5750a69eff869d87a68635810648f
+	b2sums = 14da0443aeb3fb306c1f4bc139c74cc65e561b8b9b818efb2ffef877ed2aa37a039dda2620e090f58afdd910201e0036d91f3868d913ccdaa42006778072a1f8
+
+pkgname = byobu

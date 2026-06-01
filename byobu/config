@@ -1,0 +1,9 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = true
+[remote "origin"]
+	url = https://github.com/dustinkirkland/byobu
+	tagOpt = --no-tags
+	fetch = +refs/*:refs/*
+	mirror = true
